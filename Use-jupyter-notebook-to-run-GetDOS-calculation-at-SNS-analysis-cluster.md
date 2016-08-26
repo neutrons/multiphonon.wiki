@@ -1,5 +1,3 @@
-# Use jupyter notebook to run GetDOS calculation at SNS analysis cluster
-
 Connect to SNS analysis cluster using thinlinc client or browser. All the following actions happen inside the SNS analysis cluster window.
 
 * First open a browser window:
