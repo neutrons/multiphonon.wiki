@@ -5,13 +5,13 @@ Connect to SNS analysis cluster using thinlinc client or browser. All the follow
 ![empty-browser2](https://cloud.githubusercontent.com/assets/1796155/18020160/085530de-6bae-11e6-906b-82ff6d0aeb2e.png)
 * Then start a terminal and type in the following commands to start the jupyter server:
 ```
-    create a directory to save notebooks
+    1. create a directory to save notebooks
     $ mkdir -p notebooks
-    change to the directory
+    2. change to the directory
     $ cd notebooks
-    setup the path to the jupyter command
+    3. setup the path to the jupyter command
     $ export PATH=~lj7/software/miniconda2/envs/jupyter/bin:$PATH
-    start jupyter notebook in the background
+    4. start jupyter notebook in the background
     $ jupyter notebook &
 ```
 
