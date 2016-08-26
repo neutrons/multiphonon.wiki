@@ -26,5 +26,5 @@ Connect to SNS analysis cluster using thinlinc client or browser. All the follow
 * Refresh the browser window to see the new notebook
 
 ![browserroot-showgetdosgui](https://cloud.githubusercontent.com/assets/1796155/18019649/14c13e10-6bab-11e6-88ab-0bd37d3396c8.png)
-* Click the new notebook to open it
+* Click the new notebook to open it, and follow the instructions in there.
 
