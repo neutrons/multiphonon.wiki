@@ -10,7 +10,7 @@ Connect to SNS analysis cluster using thinlinc client or browser. All the follow
     2. change to the directory
     $ cd notebooks
     3. setup the path to the jupyter command
-    $ export PATH=~lj7/software/miniconda2/envs/jupyter/bin:$PATH
+    $ . /SNS/ARCS/shared/sns-chops/setup-jupyter.sh
     4. start jupyter notebook in the background
     $ jupyter notebook &
 ```
