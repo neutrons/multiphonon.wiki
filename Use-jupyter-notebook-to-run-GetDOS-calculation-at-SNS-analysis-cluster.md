@@ -1,30 +1,16 @@
 Connect to SNS analysis cluster using thinlinc client or browser. All the following actions happen inside the SNS analysis cluster window.
 
-* First open a browser window:
-
-![empty-browser2](https://cloud.githubusercontent.com/assets/1796155/18020160/085530de-6bae-11e6-906b-82ff6d0aeb2e.png)
-* Then start a terminal and type in the following commands to start the jupyter server:
-```
-    1. create a directory to save notebooks
-    $ mkdir -p notebooks
-    2. change to the directory
-    $ cd notebooks
-    3. setup the path to the jupyter command
-    $ . /SNS/ARCS/shared/sns-chops/setup-jupyter.sh
-    4. start jupyter notebook in the background
-    $ jupyter notebook &
-```
-
-![start-server](https://cloud.githubusercontent.com/assets/1796155/18019700/4184dd26-6bab-11e6-9404-9e732c1d7cab.png)
-* Now a new browser tab will show up with the contents of the ~/notebooks directory
-
-![browser-root2](https://cloud.githubusercontent.com/assets/1796155/18020167/1146b302-6bae-11e6-93cf-9fb90629aa4a.png)
+* First [start the jupyter notebook](./Tutorial:-Start-jupyter-notebook-server-at-SNS-analysis-cluster) if you have not done so
 * Make a copy of the notebook template in the terminal:
 
- `$ cp /SNS/ARCS/shared/sns-chops/multiphonon/examples/GetDOS_GUI.ipynb .`
+```
+$ cp /SNS/ARCS/shared/sns-chops/multiphonon/examples/GetDOS_GUI.ipynb ~/notebooks/MySample.ipynb
+```
 
-* Refresh the browser window to see the new notebook
-
-![browserroot-showgetdosgui](https://cloud.githubusercontent.com/assets/1796155/18019649/14c13e10-6bab-11e6-88ab-0bd37d3396c8.png)
-* Click the new notebook to open it, and follow the instructions in there.
-
+* Open the new notebook by
+```
+$ nbopen ~/notebooks/MySample.ipynb
+```
+  A new browser window should show up.
+* In the browser window for your new notebook, click menu "Kernel" -> "Change kernel" -> "spida"
+* Follow the instructions in the notebook.
