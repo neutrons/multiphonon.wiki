@@ -1,3 +1,5 @@
+Connect to SNS analysis cluster using thinlinc client or browser. All the following actions happen inside the SNS analysis cluster window.
+
 * First open a browser window:
 
 ![empty-browser2](https://cloud.githubusercontent.com/assets/1796155/18020160/085530de-6bae-11e6-906b-82ff6d0aeb2e.png)
