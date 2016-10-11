@@ -1,3 +1,8 @@
+***
+**This tutorial is obsolete, please go to [the new tutorial](./Tutorial:-GetDOS-jupyter-notebook)**
+
+***
+
 Connect to SNS analysis cluster using thinlinc client or browser. All the following actions happen inside the SNS analysis cluster window.
 
 * First [start the jupyter notebook](./Tutorial:-Start-jupyter-notebook-server-at-SNS-analysis-cluster) if you have not done so
