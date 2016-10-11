@@ -15,11 +15,15 @@ to connect to SNS analysis cluster using thinlinc.
 
 Now you are inside the thinlinc interface for analysis.sns.gov cluster
 
-## Open GetDOS notebook
+## Open jupyter.sns.gov in a browser inside analysis.sns.gov thinlinc window
+**You can skip this step if you already opened jupyter.sns.gov**
+
 1. Open a browser
   ![open-browser](https://cloud.githubusercontent.com/assets/1796155/19162492/1a33ae56-8bc6-11e6-932b-2be341adc597.png)
 2. Browse to https://jupyter.sns.gov and log in
   ![jupyter-login](https://cloud.githubusercontent.com/assets/1796155/19162487/1a2d20d6-8bc6-11e6-8b40-097893dc69cd.png)
+
+## Open GetDOS notebook
 3. You are now presented the jupyter view of your home directory at analysis cluster as shown below. Click "notebooks"
   ![filebrowser-click-notebooks](https://cloud.githubusercontent.com/assets/1796155/19274859/aa931662-8f9f-11e6-88a5-f4e0c2034c24.PNG)
 4. Click to open"ARCS" folder
