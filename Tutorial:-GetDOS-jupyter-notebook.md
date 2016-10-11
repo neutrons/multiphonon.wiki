@@ -1,9 +1,10 @@
 This tutorial explains how to open an example jupyter notebook for running "GetDOS".
 
-You will need to [setup your jupyter notebook environment at SNS analysis cluster](./Tutorial:-Use-jupyter.sns.gov-for-the-first-time----Setup) first.
+**To use this tutorial, you will need to [setup your jupyter notebook environment at SNS analysis cluster](./Tutorial:-Use-jupyter.sns.gov-for-the-first-time----Setup) first.**
 
 ## Connect to SNS analysis cluster using thinlinc
-
+**You can skip this step if you already are inside analysis.sns.gov**
+ 
 SNS jupyter service is now only available from inside the SNS analysis cluseter. So the first step is
 to connect to SNS analysis cluster using thinlinc.
 
