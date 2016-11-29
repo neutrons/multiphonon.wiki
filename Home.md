@@ -2,5 +2,5 @@
 
 ## GetDOS
 
-* First [setup your jupyter notebook environment at SNS analysis cluster](./Tutorial:-Use-jupyter.sns.gov-for-the-first-time----Setup)
-* Then [open GetDOS jupyter notebook](./Tutorial:-GetDOS-jupyter-notebook)
+* Watch tutorial video at https://www.youtube.com/watch?v=5XOX8RdHBnQ
+* Or follow [this tutorial](./Tutorial:-GetDOS-jupyter-notebook)
