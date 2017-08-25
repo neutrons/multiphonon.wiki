@@ -1,6 +1,8 @@
 # Welcome to the multiphonon wiki!
 
-## GetDOS
+## GetDOS at SNS analysis cluster using jupyter
 
-* Watch tutorial video at https://www.youtube.com/watch?v=5XOX8RdHBnQ
+* Watch tutorial videos
+  - [Setup](https://www.youtube.com/embed/5XOX8RdHBnQ?start=0&end=36&version=3)
+  - 
 * Or follow [this tutorial](./Tutorial:-GetDOS-jupyter-notebook)
