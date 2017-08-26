@@ -2,7 +2,7 @@
 This works only for SNS DGS data
 
 Tutorial videos
-* [Setup](https://www.youtube.com/embed/5XOX8RdHBnQ?start=0&end=36&version=3)
+* [Setup first!](https://www.youtube.com/embed/5XOX8RdHBnQ?start=0&end=36&version=3)
 * [GetDOS2](https://www.youtube.com/embed/uTEEyifpG-k)
 
 # Python scripting
