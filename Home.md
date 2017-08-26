@@ -1,9 +1,10 @@
 # GetDOS at SNS analysis cluster using jupyter 
-This works only for SNS DGS data
-
-Tutorial videos
-* [Setup first!](https://www.youtube.com/embed/5XOX8RdHBnQ?start=0&end=36&version=3)
-* [GetDOS2](https://www.youtube.com/embed/uTEEyifpG-k)
+GetDOS can be performed at SNS analysis cluster through the jupyter.sns.gov website.
+* First log into SNS analysis cluster using thinlinc. The instructions for that can be found at https://analysis.sns.gov/
+* Inside the thinlinc session of analysis.sns.gov, open a browser window and connect to https://jupyter.sns.gov
+* Follow the tutorial videos below:
+  - [For the first time users, a setup is necessary](https://www.youtube.com/embed/5XOX8RdHBnQ?start=0&end=36&version=3)
+  - [Run GetDOS2](https://www.youtube.com/embed/uTEEyifpG-k) (this works for SNS data only)
 
 # Python scripting
 This works as long as the measured SQE data can be provided as histograms.
