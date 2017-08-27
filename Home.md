@@ -6,6 +6,9 @@ GetDOS can be performed at SNS analysis cluster through the jupyter.sns.gov webs
   - [For the first time users, a setup is necessary](https://www.youtube.com/embed/5XOX8RdHBnQ?start=0&end=36&version=3)
   - [Run GetDOS2](https://www.youtube.com/embed/uTEEyifpG-k) (this works for SNS data only)
 
+# GetDOS using local installation
+Examples can be found [here](../examples/README.md)
+
 # Python scripting
 This works as long as the measured SQE data can be provided as histograms.
 
