@@ -1,3 +1,5 @@
+contents here were copied to README.md of the package.
+
 # GetDOS at SNS analysis cluster using jupyter 
 GetDOS can be performed at SNS analysis cluster through the jupyter.sns.gov website.
 * First log into SNS analysis cluster using thinlinc. The instructions for that can be found at https://analysis.sns.gov/
